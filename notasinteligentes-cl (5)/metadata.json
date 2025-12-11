@@ -1,0 +1,7 @@
+{
+  "name": "NotasInteligentes CL",
+  "description": "Smart academic tracker specialized for the Chilean grading scale. Features AI-powered grade scanning, attendance tracking, and success calculators.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
